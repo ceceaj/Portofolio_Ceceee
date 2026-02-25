@@ -1,0 +1,68 @@
+/* Custom Animasi Fade In (Kode Lu Sebelumnya) */
+@keyframes fadeInUp {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+.animate-fade-in-up { animation: fadeInUp 1s ease-out forwards; }
+.animate-fade-in { animation: fadeIn 1.5s ease-out forwards; }
+html { scroll-behavior: smooth; }
+
+/* =========================================
+   CUSTOM CSS: SECTION SERTIFIKAT (DARK/LIGHT SUPPORT)
+   ========================================= */
+
+/* Gaya Default (Light Mode) */
+.cert-section {
+    padding: 100px 24px;
+    background-color: #f8fafc; /* Latar terang */
+    border-top: 1px solid #e2e8f0;
+}
+.cert-container { max-width: 1152px; margin: 0 auto; }
+.cert-header { text-align: center; margin-bottom: 64px; }
+.cert-subtitle { color: #2563eb; font-weight: 600; text-transform: uppercase; letter-spacing: 1px; font-size: 14px; margin-bottom: 12px; }
+.cert-title { color: #0f172a; font-size: 36px; font-weight: bold; margin-bottom: 16px; transition: color 0.3s ease; }
+.cert-divider { width: 80px; height: 4px; background-color: #3b82f6; margin: 0 auto; border-radius: 4px; }
+.cert-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 30px; }
+
+/* Card Default (Light Mode) */
+.cert-card {
+    background-color: #ffffff;
+    border: 1px solid #cbd5e1;
+    border-radius: 16px;
+    overflow: hidden;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+}
+.cert-card:hover { border-color: #3b82f6; transform: translateY(-8px); box-shadow: 0 20px 25px -5px rgba(59, 130, 246, 0.15); }
+
+.cert-img-wrapper { display: block; height: 250px; position: relative; overflow: hidden; background-color: #f1f5f9; }
+.cert-img { width: 100%; height: 100%; object-fit: contain; transition: transform 0.5s ease; padding: 10px; }
+.cert-card:hover .cert-img { transform: scale(1.05); }
+
+.cert-overlay { position: absolute; top: 0; left: 0; right: 0; bottom: 0; background-color: rgba(30, 58, 138, 0.5); display: flex; align-items: center; justify-content: center; opacity: 0; transition: opacity 0.3s ease; }
+.cert-card:hover .cert-overlay { opacity: 1; }
+.cert-overlay span { background-color: #2563eb; color: white; padding: 6px 16px; border-radius: 9999px; font-size: 14px; font-weight: 600; }
+
+.cert-content { padding: 24px; }
+.cert-content h3 { color: #0f172a; font-size: 18px; font-weight: bold; margin-bottom: 8px; transition: color 0.3s ease; }
+.cert-content p { color: #475569; font-size: 14px; transition: color 0.3s ease; }
+
+/* Spesial RPL (Light Mode) */
+.cert-card-special { border-color: #ca8a04; box-shadow: 0 0 15px rgba(202, 138, 4, 0.1); }
+.cert-badge { position: absolute; top: 12px; right: 12px; background-color: #eab308; color: #000; font-size: 12px; font-weight: bold; padding: 4px 8px; border-radius: 4px; }
+
+/* =========================================
+   GAYA SAAT DARK MODE AKTIF
+   ========================================= */
+.dark .cert-section { background-color: rgba(30, 41, 59, 0.3); border-top-color: #1e293b; }
+.dark .cert-subtitle { color: #60a5fa; }
+.dark .cert-title { color: #ffffff; }
+.dark .cert-card { background-color: #0f172a; border-color: #334155; }
+.dark .cert-card:hover { border-color: #3b82f6; box-shadow: 0 20px 25px -5px rgba(59, 130, 246, 0.2); }
+.dark .cert-img-wrapper { background-color: #1e293b; }
+.dark .cert-content h3 { color: #ffffff; }
+.dark .cert-content p { color: #94a3b8; }
